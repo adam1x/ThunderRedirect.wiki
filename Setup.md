@@ -38,7 +38,7 @@ For example, on macOS, open up System Preferences and navigate to `Network -> Ad
 ### Method 2: using a Chrome extension
 For this method, you will need Chrome and [Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif).  
 Once you have both installed, create a Proxy Profile in `Proxy SwitchyOmega` with your HTTP proxy server, which should look like the picture below:  
-![images/ProxyProfile.png]
+![](images/ProxyProfile.png)
 
 Now create a Switch Profile with the following source code (click on `Edit source code`), where `{PROXY_PROFILE_NAME}` is how you named the Proxy Profile that has just been created:
 
@@ -58,7 +58,7 @@ Having followed either one of the methods, you should now be able to load http:/
 
 ## Export download commands directly from Lixian's webpage
 If you already have [ThunderLixianExporter](https://github.com/binux/ThunderLixianExporter) loaded into [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), there should be a new dropdown menu available in the webpage's toolbar: `批量导出`.  
-!(LixianDropdown.png)
+![](images/LixianDropdown.png)
 
 Go ahead and select one (or more) download tasks and click on `批量导出`. Then select `Aria2` in the dropdown menu. You should see a pop up window titled `aria2 download command`. Copy all of the text within the body of this window (it could be long).
 

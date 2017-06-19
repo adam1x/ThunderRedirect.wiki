@@ -12,6 +12,7 @@ And you will need an HTTP proxy server that can access `*.xunlei.com` without be
 There are two ways to set up a proxy server for Xunlei Lixian's webpages only.
 ### Method 1: using a PAC (proxy auto-config) file
 Here is a sample PAC file (without a valid proxy server address) which routes all geoblocked Lixian webpages through the given proxy:  
+
 ```javascript
 var HTTP_PROXY = "PROXY {insert valid HTTP proxy server here}";
 
@@ -36,9 +37,11 @@ For example, on macOS, open up System Preferences and navigate to `Network -> Ad
 *You may need to restart your browser, reconnect to the internet, or restart the entire system for this to take effect.*
 ### Method 2: using a Chrome extension
 For this method, you will need Chrome and [Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif).  
-Once you have both installed, create a Proxy Profile in `Proxy SwitchyOmega` with your HTTP proxy server, which should look like the picture below:
+Once you have both installed, create a Proxy Profile in `Proxy SwitchyOmega` with your HTTP proxy server, which should look like the picture below:  
+![images/ProxyProfile.png]
 
 Now create a Switch Profile with the following source code (click on `Edit source code`), where `{PROXY_PROFILE_NAME}` is how you named the Proxy Profile that has just been created:
+
 ```
 [SwitchyOmega Conditions]
 @with result
@@ -54,7 +57,10 @@ Save, and activate this Switch Profile by left-clicking on the extension's icon 
 Having followed either one of the methods, you should now be able to load http://lixian.xunlei.com and log in without a problem (as long as your proxy is working).
 
 ## Export download commands directly from Lixian's webpage
-If you already have [ThunderLixianExporter](https://github.com/binux/ThunderLixianExporter) loaded into [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), there should be a new dropdown menu available in the webpage's toolbar: `批量导出`. Go ahead and select one (or more) download tasks and click on `批量导出`. Then select `Aria2` in the dropdown menu. You should see a pop up window titled `aria2 download command`. Copy all of the text within the body of this window (it could be long).
+If you already have [ThunderLixianExporter](https://github.com/binux/ThunderLixianExporter) loaded into [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), there should be a new dropdown menu available in the webpage's toolbar: `批量导出`.  
+!(LixianDropdown.png)
+
+Go ahead and select one (or more) download tasks and click on `批量导出`. Then select `Aria2` in the dropdown menu. You should see a pop up window titled `aria2 download command`. Copy all of the text within the body of this window (it could be long).
 
 ## Download with aria2
 Launch `aria2` with this command: `aria2c --enable-rpc --rpc-listen-all`, either on your machine or some other device on the network (e.g. a Raspberry Pi). Note the domain name or IP address of this device.  

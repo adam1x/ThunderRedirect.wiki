@@ -51,7 +51,7 @@ vod*.*.lixian.vip.xunlei.com +direct
 ```
 Save, and activate this Switch Profile by left-clicking on the extension's icon in Chrome Menu and selecting the profile.
 
-Having followed either one of the methods, you should now be able to load http://lixian.xunlei.com and login without a problem (as long as your proxy is working).
+Having followed either one of the methods, you should now be able to load http://lixian.xunlei.com and log in without a problem (as long as your proxy is working).
 
 ## Export download commands directly from Lixian's webpage
 If you already have [ThunderLixianExporter](https://github.com/binux/ThunderLixianExporter) loaded into [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), there should be a new dropdown menu available in the webpage's toolbar: `批量导出`. Go ahead and select one (or more) download tasks and click on `批量导出`. Then select `Aria2` in the dropdown menu. You should see a pop up window titled `aria2 download command`. Copy all of the text within the body of this window (it could be long).

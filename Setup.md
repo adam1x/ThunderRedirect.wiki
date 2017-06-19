@@ -59,7 +59,7 @@ Save, and activate this Switch Profile by left-clicking on the extension's icon 
 
 Having followed either one of the methods, you should now be able to load http://lixian.xunlei.com and log in without a problem (as long as your proxy is working).
 
-## Export download commands directly from Lixian's webpage
+## Export download commands from Lixian's webpage
 Once you have [ThunderLixianExporter](https://github.com/binux/ThunderLixianExporter) loaded into [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), there should be a new dropdown menu available in the Lixian webpage's toolbar: `批量导出`.  
 ![](images/LixianDropdown.png)
 
